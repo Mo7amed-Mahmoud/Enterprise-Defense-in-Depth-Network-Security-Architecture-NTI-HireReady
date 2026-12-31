@@ -283,20 +283,3 @@ R10 and R12 use local AAA authentication.
 
 IP Source Guard (S1, S6), and the banner and logging commands on ASA0, are not supported in the Packet Tracer version used. S1 and S6 still use DHCP snooping, Dynamic ARP Inspection and port security, which only partly cover the role of IP Source Guard.
 
-R6 has no DMZ to OUT zone pair, so NTP and syslog traffic from switch S7 cannot reach 10.10.10.12.
-
-## 14. Test Summary
-
-| \#  | Test                   | Expected result            | Actual result |
-|-----|------------------------|----------------------------|---------------|
-| 1   | OSPF adjacencies       | FULL                       |               |
-| 2   | DHCP on VLAN 10 and 20 | Address assigned           |               |
-| 3   | VPN ping PC1 to PC11   | Success, traffic encrypted |               |
-| 4   | PC9 opens the web site | Success                    |               |
-| 5   | PC6 opens the web site | Blocked                    |               |
-| 6   | PC5 opens the web site | Blocked                    |               |
-| 7   | Outside to Server0 web | Success                    |               |
-| 8   | Outside to PC12        | Blocked                    |               |
-| 9   | SSH to R3 with TACACS+ | Success                    |               |
-
-## 
